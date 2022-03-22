@@ -2,11 +2,14 @@ Welcome to the civic-tech-structure wiki!
 
 ### Passwords 
 1password vault called Civic Structure Project
-- Gmail: admin@civictechstructure.org (this user can permission other users)
+- Gmail: admin@civictechstructure.org (this user can permission other users in gsuite)
 - Gmail: civictech
 - Google Voice number: 
 - Guidestar
 - Techsoup
+
+### Resources
+Gsuite (https://admin.google.com/)
 
 ### Users 
 usersare name in paren @ civictechstructure.org
